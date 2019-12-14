@@ -1,0 +1,6 @@
+Welcome to the channel wiki!
+
+==Cara Instal==
+* Download: https://gojs.net/latest/download.html
+* Clone GitHub: https://github.com/NorthwoodsSoftware/GoJS
+* Instal via NPM: https://www.npmjs.com/package/gojs
